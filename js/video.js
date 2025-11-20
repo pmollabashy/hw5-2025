@@ -14,11 +14,11 @@ window.addEventListener("load", function() {
         document.querySelector("#volume").textContent = Math.round(video.volume * 100) + "%";
     }
 
-    document.querySelector("#play").addEventListener("click", function() {
-        video.play();
-        updateVolumeDisplay();
-        console.log("Play Video");
-    });
+	document.querySelector("#play").addEventListener("click", function() {
+    	updateVolumeDisplay();
+    	video.play();
+    	console.log("Play Video");
+	});
 
     document.querySelector("#pause").addEventListener("click", function() {
         video.pause();
